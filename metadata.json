@@ -1,0 +1,5 @@
+{
+  "name": "APEX Energy - Client Pipeline",
+  "description": "A dashboard to track clients for APEX Energy through their sales pipeline, showcasing their current stage, next steps, demand, and total potential.",
+  "requestFramePermissions": []
+}
